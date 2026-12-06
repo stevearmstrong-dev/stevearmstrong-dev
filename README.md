@@ -2,8 +2,6 @@
 Well hello there! ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) Thankyou for visiting my profile!
 =======================================================================================================================================
 
-[![Steve Armstrong's Last 31 days github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=stevearmstrong-dev&custom_title=Steve's%20Last%2031%20days%20Contribution%20Graph&theme=github)](https://github.com/stevearmstrong-dev/github-readme-activity-graph)
-
 ### Work experience 👔
 | Job Position           | Company         | Full Time / Contract                         | Work Period       | Location               | Domain             | Work Status       |
 | ---------------------- | --------------- | -------------------------------------------- | ----------------- | ---------------------- | ------------------ | ----------------- |
